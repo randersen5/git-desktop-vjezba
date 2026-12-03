@@ -1,2 +1,3 @@
 Početak rada na projektu.
 Ovo je moja druga tekstualna datoteka u Git repozitoriju.
+Dodana nova bilješka tijekom druge faze rada.
